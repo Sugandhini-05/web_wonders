@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='add_item.css') }}">
+<center>
+<h2>Add Lost / Found Item</h2>
+<form method="post">
+  <label>Title<br><input name="title" required></label><br>
+  <label>Description<br><textarea name="description"></textarea></label><br>
+  <label>Type<br>
+    <select name="item_type">
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+  </label><br>
+  <label>Location<br><input name="location"></label><br>
+  <label>Contact (phone / email)<br><input name="contact"></label><br>
+  <label>Date (optional)<br><input type="date" name="date_reported"></label><br>
+  <button type="submit">Submit</button>
+</form>
+</center>
+{% endblock %}

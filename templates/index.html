@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 style="text-align: center;">Welcome to Lost & Found Portal</h1>
+<p >Report lost or found items and help owners reunite with their belongings.</p>
+<ul>
+  <li><a href="{{ url_for('add_item') }}">Report an item (lost / found)</a></li>
+  <li><a href="{{ url_for('list_items') }}">Browse open items</a></li>
+</ul>
+{% endblock %}

@@ -1,0 +1,339 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+.topnav { background: #222; padding: 10px; display:flex; gap:15px; text-align: center; }
+.topnav a { color: white; text-decoration: none; text-align: center;}
+.container { padding: 20px; }
+form input, form textarea, form select { display:block; margin:8px 0 16px 0; padding:8px; width:320px; max-width:100%; }
+button { padding:8px 12px; }
+.flash { padding:8px; margin-bottom:12px; border-radius:4px; }
+.flash.success { background:#e0f7e9; color:#064e3b; }
+.flash.danger { background:#fdecea; color:#661717; }
+.admin-table { width:100%; border-collapse: collapse; }
+.admin-table th, .admin-table td { border:1px solid #ddd; padding:8px; text-align:left; }
+.admin-table tr.resolved { background:#f3f4f6; }
+.items li { margin-bottom:8px; }
+
+.topnav a:hover { 
+    background:white; 
+    color: black;
+    transform: translateY(-2px);
+    transition: 0.3s ease;
+}
+
+/* --- Wrapper --- */
+center {
+    width: 100%;
+}
+
+/* --- Page Heading --- */
+h2 {
+    margin-top: 20px;
+    font-size: 28px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* --- Form Styling --- */
+form {
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 25px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: left;
+}
+
+/* Labels */
+form label {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    display: block;
+    margin-top: 12px;
+}
+
+/* Input / Textarea / Select */
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #0077cc;
+    box-shadow: 0 0 4px rgba(0,119,204,0.4);
+}
+
+/* Textarea size */
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    background: #0077cc;
+    border: none;
+    color: white;
+    padding: 12px;
+    margin-top: 18px;
+    font-size: 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #005fa3;
+}
+
+/* Page title */
+h2 {
+    margin-top: 20px;
+    text-align: center;
+    color: #2c3e50;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Table wrapper */
+.admin-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Main table styling */
+.admin-table {
+    width: 95%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.admin-table thead {
+    background: #0a84ff;
+    color: white;
+}
+
+.admin-table th {
+    padding: 14px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Rows */
+.admin-table td {
+    padding: 14px;
+    font-size: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #333;
+}
+
+/* Zebra row effect */
+.admin-table tbody tr:nth-child(even) {
+    background: #f8faff;
+}
+
+.admin-table tbody tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+/* Hover effect */
+.admin-table tbody tr:hover {
+    background: #e8f2ff;
+    transition: 0.2s;
+}
+
+/* Links */
+.admin-table td a {
+    color: #0a84ff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.admin-table td a:hover {
+    text-decoration: underline;
+}
+
+/* Status color tags */
+.lost {
+    background: #ffe7e7 !important;
+}
+
+.found {
+    background: #e7ffe9 !important;
+}
+
+/* Make it responsive */
+@media (max-width: 768px) {
+    .admin-table th, .admin-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
+
+/* ------------------------------
+   Global & Background Styling
+--------------------------------*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../images/bg.jpg");  /* 🖼 Background image here */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    backdrop-filter: blur(3px);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.86);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 30px rgba(0,0,0,0.2);
+}
+
+/* ------------------------------
+   Navbar Styling
+--------------------------------*/
+.topnav {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 18px 0;
+    text-align: center;
+    box-shadow: 0px 3px 15px rgba(0,0,0,0.4);
+}
+
+.topnav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.topnav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    font-weight: bold;
+    color: #ffeb3b;
+}
+
+/* ------------------------------
+   Flash Messages
+--------------------------------*/
+.flash {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.flash.success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 5px solid #28a745;
+}
+
+.flash.error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 5px solid #dc3545;
+}
+
+.flash.info {
+    background: #cce5ff;
+    color: #004085;
+    border-left: 5px solid #007bff;
+}
+
+/* ------------------------------
+   Buttons
+--------------------------------*/
+button, .btn {
+    background: #0078ff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background: #0056c7;
+}
+
+/* ------------------------------
+   Forms
+--------------------------------*/
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* ------------------------------
+   Table Styling
+--------------------------------*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #0078ff;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    background: #ffffffd6;
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+}
+
+table tr:hover td {
+    background: #e7f0ff;
+}
+
+/* ------------------------------
+   Mobile Responsive
+--------------------------------*/
+@media (max-width: 768px) {
+    .topnav a {
+        display: block;
+        padding: 10px;
+        margin: 5px 0;
+    }
+
+    .container {
+        width: 95%;
+        margin: 15px auto;
+    }
+}
+

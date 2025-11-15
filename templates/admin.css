@@ -1,0 +1,93 @@
+/* ----------- GLOBAL PAGE STYLE ----------- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* Center heading */
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #222;
+    letter-spacing: 1px;
+}
+
+/* ----------- MAIN TABLE WRAPPER ----------- */
+.admin-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+    border-radius: 15px;
+}
+
+/* ----------- TABLE STYLE ----------- */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.admin-table thead {
+    background: #1f2937; 
+    color: white;
+}
+
+.admin-table th, 
+.admin-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table tbody tr:hover {
+    background: #f1f5f9;
+    transition: 0.2s;
+}
+
+/* ----------- LINKS ----------- */
+.admin-table a {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.admin-table a:hover {
+    text-decoration: underline;
+}
+
+/* ----------- STATUS COLORING ----------- */
+.open {
+    background: #ecfdf5;
+}
+
+.resolved {
+    background: #fef2f2;
+}
+
+/* Status badge style (if needed later) */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-open {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-resolved {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
